@@ -1,6 +1,6 @@
 # Free Cloud Guardian
 
-Current version v0.1.0
+Current version v0.2.0
 
 One panel for all your free cloud resources: expiry, quota, billing and renewals, with Bark + Telegram alerts.
 
@@ -14,3 +14,5 @@ One panel for all your free cloud resources: expiry, quota, billing and renewals
 1. Copy `config.example.py` to `config.py` and edit the config block at the top.
 2. Run `python3 -m guardian.app`.
 3. Run `python3 -m unittest discover -s tests`.
+
+Contact: rrn@muse.ai
