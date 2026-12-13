@@ -1,5 +1,11 @@
 # 白嫖云管家 Free Cloud Guardian
 
+## 📺 YouTube 视频教程 / Video Tutorials
+
+- [白嫖云实验室 Free Cloud Lab（中英教程 / Tutorials）](https://www.youtube.com/@FreeCloudLab)
+
+
+
 当前版本 v0.1.0
 
 一个面板管住所有免费/白嫖资源：到期、额度、账单、续期全自动盯，Bark + Telegram 双推。

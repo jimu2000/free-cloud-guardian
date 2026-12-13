@@ -1,5 +1,11 @@
 # Free Cloud Guardian
 
+## 📺 YouTube 视频教程 / Video Tutorials
+
+- [白嫖云实验室 Free Cloud Lab（中英教程 / Tutorials）](https://www.youtube.com/@FreeCloudLab)
+
+
+
 Current version v0.1.0
 
 One panel for all your free cloud resources: expiry, quota, billing and renewals, with Bark + Telegram alerts.
